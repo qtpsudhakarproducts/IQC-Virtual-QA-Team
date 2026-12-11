@@ -1,5 +1,5 @@
 {
-  "name": "IQC Agentic QA Team",
+  "name": "IQC Virtual QA Team",
   "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
   "forwardPorts": [3000],
   "portsAttributes": { "3000": { "label": "IQC Shop" } },
