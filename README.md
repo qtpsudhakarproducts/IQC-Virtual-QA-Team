@@ -1,4 +1,4 @@
-# IQC Agentic QA Team: a virtual QA team on an AI-native repository
+# IQC Virtual QA Team: a team of agents on an AI-native repository
 
 The sample for **Virtual QA Team** (Swaroop Nadella) at the Indian QA Club meetup,
 12 Dec 2026: *every QA engineer becomes a lead; agents are the engineers.*
